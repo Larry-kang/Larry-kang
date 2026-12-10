@@ -9,7 +9,7 @@ C#／.NET 後端工程師，關注系統整合、工作流程自動化與實用�
 ## 持續使用的工具
 
 - **[Larry Lab](https://lab.larrykang.com/)** — 房貸、信貸、股票質押、退休與投資組合試算。〔[程式碼](https://github.com/Larry-kang/larry-lab)〕
-- **[Larry 市場觀測站](https://larry-kang.github.io/market-regime-weekly/)** — 台股、美股與加密市場的每日資料、日報／週報、資產排行與歷史試算。〔[程式碼](https://github.com/Larry-kang/market-regime-weekly)〕
+- **[Larry 市場觀測站](https://market.larrykang.com/)** — 台股、美股與加密市場的每日資料、日報／週報、資產排行與歷史試算。〔[程式碼](https://github.com/Larry-kang/market-regime-weekly)〕
 
 ## 展示與實驗
 
