@@ -1,20 +1,22 @@
 # Larry
 
-[個人網站與公開履歷](https://larrykang.com/)
+English | [繁體中文](README.zh-TW.md)
 
-C#／.NET 後端工程師，關注系統整合、工作流程自動化與實用工具。
+[Personal website & public resume](https://larrykang.com/)
 
-把日常遇到的問題做成工具，持續使用、驗證與改進。個人作品依任務採 Agent 協作，重視規格、結果核對與完成範圍。
+C#/.NET backend engineer focused on system integration, workflow automation, and practical tools.
 
-## 可直接體驗
+I turn everyday problems into tools, then keep using, testing, and improving them. For my personal projects, I work with AI agents on a per-task basis and put the emphasis on specs, checking results, and keeping to the agreed scope.
 
-- **[Larry Lab](https://lab.larrykang.com/)** — 房貸、信貸、股票質押、退休與投資組合試算。〔[程式碼](https://github.com/Larry-kang/larry-lab)〕
-- **[Larry 市場觀測站](https://market.larrykang.com/)** — 台股、美股與加密市場的每日資料、日報／週報、資產排行與歷史試算。〔[程式碼](https://github.com/Larry-kang/market-regime-weekly)〕
-- **時代人生 · Epochs of One** — 用公開人口與經濟資料模擬不同出生年代與地點的人生。做出職涯、住房與投資選擇，看它們如何改變人生走向。〔[開始遊玩](https://play.larrykang.com/)｜[看原始碼](https://github.com/Larry-kang/epochs-of-one)〕
+## Try It Live
 
-## 本機展示與原型
+- **[Larry Lab](https://lab.larrykang.com/)** — Calculators for mortgages, personal loans, stock-pledged loans, retirement, and investment portfolios. [[Code]](https://github.com/Larry-kang/larry-lab)
+- **[Larry Market Observatory](https://market.larrykang.com/)** — Daily data, daily and weekly reports, asset rankings, and historical calculations for Taiwan, US, and crypto markets. [[Code]](https://github.com/Larry-kang/market-regime-weekly)
+- **Epochs of One** — Simulate a life across different birth eras and places using public demographic and economic data. Make career, housing, and investment choices, and see how they change the way that life unfolds. [[Play](https://play.larrykang.com/) | [Source](https://github.com/Larry-kang/epochs-of-one)]
 
-- **[PetPet.Modern](https://github.com/Larry-kang/PetPet/tree/master/PetPet.Modern)** — .NET 8 寵物社群本機 Demo，提供 SQLite 自動初始化、合成資料與啟動腳本，已驗證從 GitHub 全新下載後首次啟動；未對外營運。
-- **[QR-Payment-Core｜QR 支付交易紀錄 POC](https://github.com/Larry-kang/QR-Payment-Core)** — C#／.NET 10 與 SQLite 早期 POC，提供交易記錄 API、基本重複 key 檢查與唯一索引；主掃／被掃付款流程尚未實作，不處理真實金流。
+## Local Demos & Prototypes
+
+- **[PetPet.Modern](https://github.com/Larry-kang/PetPet/tree/master/PetPet.Modern)** — A local demo of a .NET 8 pet community app, with automatic SQLite setup, synthetic data, and startup scripts. Verified to run on first launch after a fresh download from GitHub; not operated as a public service.
+- **[QR-Payment-Core | QR Payment Transaction Log POC](https://github.com/Larry-kang/QR-Payment-Core)** — An early POC built with C#/.NET 10 and SQLite, offering a transaction logging API, a basic duplicate-key check, and a unique index. The customer-scan and merchant-scan payment flows are not implemented yet, and it does not handle real money.
 
 [LinkedIn](https://www.linkedin.com/in/larry-kang/)
