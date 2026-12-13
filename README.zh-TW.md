@@ -12,6 +12,7 @@ C#／.NET 後端工程師，關注系統整合、工作流程自動化與實用�
 
 - **[Larry Lab](https://lab.larrykang.com/)** — 房貸、信貸、股票質押、退休與投資組合試算。〔[程式碼](https://github.com/Larry-kang/larry-lab)〕
 - **[Larry 市場觀測站](https://market.larrykang.com/)** — 台股、美股與加密市場的每日資料、日報／週報、資產排行與歷史試算。〔[程式碼](https://github.com/Larry-kang/market-regime-weekly)〕
+- **[Larry Cube Timer](https://cube.larrykang.com/)** — 結合實體魔術方塊速解計時與 3×3 虛擬方塊，支援鍵盤與觸控。可安裝，首次載入並完成快取後可離線使用。
 - **時代人生 · Epochs of One** — 用公開人口與經濟資料模擬不同出生年代與地點的人生。做出職涯、住房與投資選擇，看它們如何改變人生走向。〔[開始遊玩](https://play.larrykang.com/)｜[看原始碼](https://github.com/Larry-kang/epochs-of-one)〕
 
 ## 本機展示與原型
