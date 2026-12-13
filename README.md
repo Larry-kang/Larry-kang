@@ -12,6 +12,7 @@ I turn everyday problems into tools, then keep using, testing, and improving the
 
 - **[Larry Lab](https://lab.larrykang.com/)** — Calculators for mortgages, personal loans, stock-pledged loans, retirement, and investment portfolios. [[Code]](https://github.com/Larry-kang/larry-lab)
 - **[Larry Market Observatory](https://market.larrykang.com/)** — Daily data, daily and weekly reports, asset rankings, and historical calculations for Taiwan, US, and crypto markets. [[Code]](https://github.com/Larry-kang/market-regime-weekly)
+- **[Larry Cube Timer](https://cube.larrykang.com/)** — A speedcubing timer for physical cubes and a 3×3 virtual cube you can turn with a keyboard or touch. Installable and available offline after the first load.
 - **Epochs of One** — Simulate a life across different birth eras and places using public demographic and economic data. Make career, housing, and investment choices, and see how they change the way that life unfolds. [[Play](https://play.larrykang.com/) | [Source](https://github.com/Larry-kang/epochs-of-one)]
 
 ## Local Demos & Prototypes
