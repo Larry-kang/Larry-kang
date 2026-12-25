@@ -4,9 +4,9 @@ English | [繁體中文](README.zh-TW.md)
 
 [Personal website & public resume](https://larrykang.com/)
 
-C#/.NET backend engineer focused on system integration, workflow automation, and practical tools.
+Senior C#/.NET backend engineer focused on system integration, transaction reliability, workflow automation, and practical tools.
 
-I turn everyday problems into tools, then keep using, testing, and improving them. For my personal projects, I work with AI agents on a per-task basis and put the emphasis on specs, checking results, and keeping to the agreed scope.
+I turn everyday problems into tools, then keep using, testing, and improving them. I use AI agents for scoped implementation tasks, while defining specifications, reviewing code, and validating tests and delivery outcomes myself.
 
 ## Try It Live
 
